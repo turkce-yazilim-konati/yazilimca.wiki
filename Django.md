@@ -1,0 +1,1 @@
+Django hakkında bilmeniz gerekenler.
