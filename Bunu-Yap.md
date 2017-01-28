@@ -1,12 +1,12 @@
 Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu aşamalardan geçir.
 
-+ Python kurulumunu yapmış ol
-+ Django kurulumunu yapmış ol
-+ Django'da "tutorial" adında bir proje oluştur
-+ Django'da "polls" adında bir uygulama oluştur
-+ localhost'u özel bir port kullanarak çalıştır.
-+ Bu dosyaların ne anlama geldiğini öğren.
- + __init__.py
++ 1:: Python kurulumunu yapmış ol
++ 2:: Django kurulumunu yapmış ol
++ 3:: Django'da "tutorial" adında bir proje oluştur
++ 4:: Django'da "polls" adında bir uygulama oluştur
++ 5:: localhost'u özel bir port kullanarak çalıştır.
++ 6:: Bu dosyaların ne anlama geldiğini öğren.
+ + __init_\_.py
  + admin.py
  + apps.py
  + migrations/
