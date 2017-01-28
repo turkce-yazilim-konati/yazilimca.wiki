@@ -1,5 +1,6 @@
 Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu aşamalardan geçir.
 
+# AŞAMA 1
 + 1:: Python kurulumunu yapmış ol
 + 2:: Django kurulumunu yapmış ol
 + 3:: Django'da "tutorial" adında bir proje oluştur
