@@ -5,8 +5,8 @@ Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu 
 + 2:: Django kurulumunu yapmış ol
 + 3:: Django'da "tutorial" adında bir proje oluştur
 + 4:: Django'da "polls" adında bir uygulama oluştur
-+ 5:: localhost'u özel bir port kullanarak çalıştır.
-+ 6:: Bu dosyaların ne anlama geldiğini öğren.
++ 5:: localhost'u özel bir port kullanarak çalıştır
++ 6:: Bu dosyaların ne anlama geldiğini öğren
  + __init_\_.py
  + admin.py
  + apps.py
@@ -14,3 +14,4 @@ Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu 
  + models.py
  + tests.py
  + views.py
++ 7:: https://regex101.com/ ne işe yaradığını öğren
