@@ -1,0 +1,1 @@
+Django kurulumu hakkında bilmeniz gerekenler.
