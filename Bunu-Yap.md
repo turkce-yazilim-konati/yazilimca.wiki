@@ -15,4 +15,4 @@ Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu 
  + tests.py
  + views.py
 + 7:: https://regex101.com/ ne işe yaradığını öğren
-+ 8:: Oluşturduğun APP'nin içerisinde urls.py dosyası neden yok ve oluşturursak n'olur?
++ 8:: Oluşturduğun APP'nin içerisinde urls.py dosyası bulunmaz. Gerektiği durumlarda kendin oluşturmalısın.
