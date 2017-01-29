@@ -6,3 +6,4 @@
 
 # Bunu Yap
 * [İşte bunları](https://github.com/djangoogreniyorum/minik/wiki/bunu-yap)
+* [Olabilir mi?](https://github.com/djangoogreniyorum/minik/wiki/olabilir-mi)
