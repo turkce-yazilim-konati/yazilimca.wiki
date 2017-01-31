@@ -20,4 +20,8 @@ Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu 
 + 10:: polls/ uygulamasına web tarayıcı ile eriştiğinizde ekranda "Merhaba" mesajını görecek hale getirin.
 
 # AŞAMA 2
-+ 1::
++ 1:: Veritabanı kurulumunu yap.
++ 2:: Polls uygulaması için modellendirmeyi yap.
++ 3:: Modelleri etkinleştir.
++ 4:: Django Admin ayarlarını yap. Kullanıcı adı ve şifreni oluştur.
++ 5:: Uygulamayı admin panelinde yönet.
