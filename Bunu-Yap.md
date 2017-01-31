@@ -18,3 +18,6 @@ Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu 
 + 8:: Oluşturduğun APP'nin içerisinde urls.py dosyası bulunmaz. Gerektiği durumlarda kendin oluşturmalısın.
 + 9:: Oluşturulmuş APP'nin URL yapısını oluşturun
 + 10:: polls/ uygulamasına web tarayıcı ile eriştiğinizde ekranda "Merhaba" mesajını görecek hale getirin.
+
+# AŞAMA 2
++ 1::
