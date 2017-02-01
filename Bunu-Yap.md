@@ -25,3 +25,6 @@ Hepimizin yeterince aynı şeyleri biliyor olmamız için öncelikle kendini bu 
 + 3:: Modelleri etkinleştir.
 + 4:: Django Admin ayarlarını yap. Kullanıcı adı ve şifreni oluştur.
 + 5:: Uygulamayı admin panelinde yönet.
+
+# AŞAMA 3
++ 1::
