@@ -2,7 +2,7 @@
 
 **Başlangıç**
 * [Neden Türkçe?](https://github.com/turkce-yazilim-konati/yazilimca/wiki/Neden-T%C3%BCrk%C3%A7e%3F)
-* [Amaçlar](https://github.com/turkce-yazilim-konati/yazilimca/wiki/amaclar)
+* [Amaçlar](https://github.com/turkce-yazilim-konati/yazilimca/wiki/Amaçlar)
 
 # Bunu Yap
 * [İşte bunları](https://github.com/djangoogreniyorum/minik/wiki/bunu-yap)
