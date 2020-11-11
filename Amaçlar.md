@@ -6,7 +6,7 @@
    - Var olan bir yazılım dilini Türkçe ile yazabilmek.
    - Yazılım dilleri arasında çeviri alt yapısı oluşturmak.
 - PYTHON dili başta olmak üzere, HTML, CSS gibi türlü türlü dilleri Türkçe kullanabilmek
-- Birbirine anında çevrilebilir İngilizce - Türkçe dil düzeni kurmak.
+- Birbirine anında çevrilebilir İngilizce - Türkçe yazılım dili düzeni kurmak.
 
 ## Adımlar
 
