@@ -1,1 +1,1 @@
-# Amaçlar
+- amaç 1
