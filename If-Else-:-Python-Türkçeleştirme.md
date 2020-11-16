@@ -4,3 +4,15 @@
 if koşul:
    print("İşlem Yap")
 ```
+
+# Türkçe Öneriler
+
+```python
+Eğer koşul:
+   yaz("İşlem Yap")
+```
+
+```python
+koşul ise:
+   ("İşlem Yap")yaz
+```
