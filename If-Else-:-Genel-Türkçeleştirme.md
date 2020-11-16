@@ -1,18 +1,24 @@
 İngilizce dilinde **if** sözcüğünün anlamı Türkiye Türkçesinde "**eğer, ise**" gibi sözcüklere denk gelir. Örnek olarak şu kodları inceleyebilirsiniz.
 
+# Türler
 ```
 if koşul:
-   print("İşlem Yap")
+   print("İşlem başladı!")
+else:
+   print("Kapalı!")
 ```
 
 # Türkçe Öneriler
-
 ```
-Eğer koşul:
-   yaz("İşlem Yap")
+eğer koşul:
+   yaz("İşlem başladı!")
+değilse:
+   yaz("Kapalı!")
 ```
 
 ```
 koşul ise:
-   ("İşlem Yap")yaz
+   ("İşlem başladı!")yaz
+değilse:
+   ("Kapalı!")yaz
 ```
