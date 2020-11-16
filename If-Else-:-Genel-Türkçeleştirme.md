@@ -1,4 +1,4 @@
-İngilizce dilinde **if** sözcüğünün anlamı Türkiye Türkçesinde "**eğer, ise**" gibi sözcüklere denk gelir. Örnek olarak şu kodları inceleyebilirsiniz.
+İngilizce dilinde **if** sözcüğünün anlamı Türkiye Türkçesinde "**eğer, ise**", "else" ise "değilse" gibi sözcüklere denk gelir. Örnek olarak şu kodları inceleyebilirsiniz.
 
 # Türler
 ```python
