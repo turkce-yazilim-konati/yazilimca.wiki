@@ -1,13 +1,36 @@
 İngilizce dilinde **if** sözcüğünün anlamı Türkiye Türkçesinde "**eğer, ise**" gibi sözcüklere denk gelir. Örnek olarak şu kodları inceleyebilirsiniz.
 
 # Türler
-```
-if koşul:
-   print("İşlem başladı!")
+```python
+if a > b:
+   print("a büyüktür b")
+elif a == b:
+   print("a eşittir b")
 else:
-   print("Kapalı!")
+   print("a küçüktür b")
 ```
-
+```php
+<?php
+if ($a > $b) {
+    echo "a büyüktür b";
+} elseif ($a == $b) {
+    echo "a eşittir b";
+} else {
+    echo "a küçüktür b";
+}
+?>
+```
+```php
+<?php
+if ($a > $b):
+    echo "a büyüktür b";
+elseif ($a == $b): // Sözcüklerin birleşik oluşuna dikkat!
+    echo "a eşittir b";
+else:
+    echo "a küçüktür b";
+endif;
+?>
+```
 # Türkçe Öneriler
 ```
 eğer koşul:
