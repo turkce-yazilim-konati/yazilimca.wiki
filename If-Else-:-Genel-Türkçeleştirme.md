@@ -31,6 +31,15 @@ else:
 endif;
 ?>
 ```
+```c++
+if (a > b) {
+  cout << "a büyüktür b";
+} else if (a == b) {
+  cout << "a eşittir b";
+} else {
+  cout << "a küçüktür b";
+}
+```
 # Türkçe Öneriler
 ```
 eğer koşul:
