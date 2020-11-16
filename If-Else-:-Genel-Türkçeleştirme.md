@@ -2,6 +2,7 @@
 
 # Türler
 ```python
+//PYTHON
 if a > b:
    print("a büyüktür b")
 elif a == b:
@@ -32,6 +33,7 @@ endif;
 ?>
 ```
 ```c++
+//C++
 if (a > b) {
   cout << "a büyüktür b";
 } else if (a == b) {
