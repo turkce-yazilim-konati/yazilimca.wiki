@@ -56,3 +56,4 @@ koşul ise:
 değilse:
    ("Kapalı!")yaz
 ```
+.
