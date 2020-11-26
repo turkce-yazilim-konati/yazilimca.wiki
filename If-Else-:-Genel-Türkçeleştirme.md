@@ -3,7 +3,9 @@
 # Sözcükler
 
 if = (söz başında) **eğer**, (söz sonunda) **ise**
+
 elif = (söz başında) **değilse ****eğer**, **değili **-------- **ise**
+
 else = **değilse**
 
 # Türler
