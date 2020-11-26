@@ -2,11 +2,11 @@
 
 # Sözcükler
 
-if = **eğer**, **ise**
+if = eğer, ise
 
-elif = **değilse ****eğer**, **değili **-------- **ise**
+elif = değilse eğer, değili -------- ise
 
-else = **değilse**
+else = değilse
 
 # Türler
 ```python
