@@ -8,6 +8,7 @@
 
 **Bilgiler**
 * [İmler ile Anlamları](İmler-ile-Anlamları)
+* [Değişkenler](Değişkenler)
 
 # Alanlar
 * [Türkçeleştirme](T%C3%BCrk%C3%A7ele%C5%9Ftirme)
