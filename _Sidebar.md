@@ -6,6 +6,8 @@
 * [Neden Türkçe?](Neden-T%C3%BCrk%C3%A7e%3F)
 * [Amaçlar](Amaçlar)
 
+**Bilgiler**
+* [İmler ile Anlamları]()
 
 # Alanlar
 * [Türkçeleştirme](T%C3%BCrk%C3%A7ele%C5%9Ftirme)
