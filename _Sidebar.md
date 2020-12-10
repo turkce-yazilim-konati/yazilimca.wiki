@@ -7,7 +7,7 @@
 * [Amaçlar](Amaçlar)
 
 **Bilgiler**
-* [İmler ile Anlamları]()
+* [İmler ile Anlamları](İmler-ile-Anlamları)
 
 # Alanlar
 * [Türkçeleştirme](T%C3%BCrk%C3%A7ele%C5%9Ftirme)
