@@ -4,5 +4,6 @@ Alanımızı ilgilendiren sözlükte geçen anlamı ile açıklayacak olursak; "
 # Damga Türleri
 
 **Sözlükçük**
+
 Damga Dizisi = Character Array
 
