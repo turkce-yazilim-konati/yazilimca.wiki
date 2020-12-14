@@ -9,10 +9,7 @@ Alanımızı ilgilendiren sözlükte geçen anlamı ile açıklayacak olursak; "
 
 
 **Sözlükçük**  
-- Damga  
-  - Character (**İng**)~(Karakter - **TRTü**)  
-
-- Damga Dizisi  
-  - Character Array (**İng**)~(Karakter Dizisi - **TRTü**)  
+- **Damga** |  _**İng:** Character(**TRTü:** Karakter)_  
+- **Damga Dizisi** | _**İng:** Character Array (**TRTü:** Karakter Dizisi)_  
 
 [Kısaltma Bilgisi](../wiki/Kısaltma-Bilgisi)
