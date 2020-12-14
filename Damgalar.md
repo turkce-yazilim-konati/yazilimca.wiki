@@ -10,6 +10,6 @@ Alanımızı ilgilendiren sözlükte geçen anlamı ile açıklayacak olursak; "
 
 **Sözlükçük**  
 Damga = **İng**: Character (TTü: Karakter)  
-Damga Dizisi = **İng**: Character Array
+Damga Dizisi = **İng**: Character Array  
 
-[Kısaltma Bilgisi](../wiki/Kısaltma_Bilgisi)
+[Kısaltma Bilgisi](../wiki/Kısaltma-Bilgisi)
