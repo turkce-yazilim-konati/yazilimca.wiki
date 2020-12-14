@@ -8,7 +8,8 @@ Alanımızı ilgilendiren sözlükte geçen anlamı ile açıklayacak olursak; "
 
 
 
-**Sözlükçük**
+**Sözlükçük**  
+Damga = **İng**: Character (TTü: Karakter)  
+Damga Dizisi = **İng**: Character Array
 
-Damga Dizisi = Character Array
-
+[Kısaltma Bilgisi](../wiki/Kısaltma_Bilgisi)
