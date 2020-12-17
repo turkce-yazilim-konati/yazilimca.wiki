@@ -6,8 +6,9 @@ Alanımızla ilgili sözlük anlamını; "**_bir neηin kime, hangi çağa ait o
 # Damga Dizileri
 
 
-**Sözlükçük**  
+**Sözlükçük**  Ortak Türkçe
 - **Damga** |  _**İng:** Character(**TRTü:** Karakter)_  
 - **Damga Dizisi** | _**İng:** Character Array (**TRTü:** Karakter Dizisi)_  
 
 [Kısaltma Bilgisi](../wiki/Kısaltma-Bilgisi)
+Bilgicik: Bu içerik Ortak Türkçe'ye yakınlaştırılarak yazılmıştır.
