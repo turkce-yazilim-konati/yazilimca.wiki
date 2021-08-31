@@ -1,4 +1,4 @@
-# YAZILIMCA - Yazılım Dillerinin Türkçe Düzeni
+# YAZILIMCA - Türkçe Tabanlı Yazılım Dilleri Düzeni
 
 ## Genel Çizgimiz
 
