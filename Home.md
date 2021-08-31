@@ -3,7 +3,7 @@ Yazılım dillerinin ölçülerinin düzenlerinin belirlendiği kaynağa YAZILIM
 
 ## Çizgimiz
 
-Türkçe tabanlı yazılım dillerine yönelik ölçünler belirlemeyi bu çalışmada amaçladık. Olabildiğince Türkçeye göre ilerliyoruz. Ancak %100 Türkçe gibi bir çıtayı amaç edinmedik. En az %70 oranında Türkçe kullanımı yeterlidir anlayışındayız. Türkçe alanında kişiler türlü anlayış akımlarına göre ilerlemekte duşaksızdır. Ancak bu tür akımlardan hiçbiri bizim çizgimiz olarak gösterilemez. Doğru ve sağlıklı bir iş çıkarmak için elbette ince eleyip sık dokumalarla karşılanacaktır. Ancak kişilerin dillerinde yer alan Türkçenin özünden doğmamış alıntı varlığı ile sorun yaşayanlara karşı tutumumuz katıdır. Bu tutumlar başta kişilerin kendisine saygısızlık olup kimse diliyle bir başka kimsenin dilini dolayamaz.
+YAZILIMCA adlı çalışmada belli bir çizgi oluşturuyoruz. Türkçe tabanlı yazılım dillerine yönelik sözdizimler, sözcükler ve ölçünler belirleyerek ilerliyoruz. Türkçe Türkçesi başta olmak üzere Türkçe kollarını tanıyıp gözeterek adım atıyoruz.
 
 # Daha Yeni Başlıyoruz...
 
