@@ -1,1 +1,0 @@
-### Django sistem ayarlarını doğrudan admin yönetimi üzerinden yapabilir miyiz?
