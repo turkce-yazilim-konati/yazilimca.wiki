@@ -1,1 +1,6 @@
-[Facebook'ta Bize Katılın!](https://www.facebook.com/groups/815710512519539)
+1. [Github](https://github.com/turkce-yazilim-konati)
+1. [Discord](https://discord.gg/8ymtm9XPyQ)
+1. [Facebook](https://www.facebook.com/groups/815710512519539)
+1. [Youtube](https://www.youtube.com/channel/UCjI4mvKSfywzeUMpjrIYGRA)
+1. [Twitter](https://www.twitter.com/turkceyazilim)
+1. [Instagram](https://www.instagram.com/turkceyazilimkonati)
