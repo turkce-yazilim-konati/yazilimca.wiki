@@ -1,5 +1,7 @@
 # YAZILIMCA - Türkçe Tabanlı Yazılım Dilleri Düzeni
 
+Yazılım dili denince akıllarda az çok birkaç neŋ belirir. Anımsanan yazılım dilleri arasında Türkçe tabanlı olan türleri vardır. İşte bu Türkçe tabanlı yazılım dilleri tutarlı bir ilerleyişe aç durumdadır. Çeki düzen ister. YAZILIMCA olarak adlandırılmış bu çalışma yazılım dilleri düzeni kurar ve geliştirilen yazılım dilleri YAZILIMCA'ya uygun geliştirildiğinde YAZILIMCA'nın kuralları işlemeye başlar. Kısaca Türkçe tabanlı dillerin düzenini ortaya koyan varlığın adına YAZILIMCA denir.
+
 ## Genel Çizgimiz
 
 Türkçe tabanlı yazılım dillerine yönelik ölçünler belirlemeyi bu çalışmada amaçladık. Olabildiğince Türkçeye göre ilerliyoruz. Ancak %100 Türkçe gibi bir çıtayı amaç edinmedik. En az %70 oranında Türkçe kullanımı yeterlidir anlayışındayız. Türkçe alanında kişiler türlü anlayış akımlarına göre ilerlemekte duşaksızdır. Ancak bu tür akımlardan hiçbiri bizim çizgimiz olarak gösterilemez. Doğru ve sağlıklı bir iş çıkarmak için elbette ince eleyip sık dokumalarla karşılanacaktır. Ancak kişilerin dillerinde yer alan Türkçenin özünden doğmamış alıntı varlığı ile sorun yaşayanlara karşı tutumumuz katıdır. Bu tutumlar başta kişilerin kendisine saygısızlık olup kimse diliyle bir başka kimsenin dilini dolayamaz.
