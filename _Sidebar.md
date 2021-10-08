@@ -6,6 +6,8 @@
 * [Neden Türkçe?](Neden-T%C3%BCrk%C3%A7e%3F)
 * [Amaçlar](Amaçlar)
 
+**İlkeler**
+
 **Bilgiler**
 * [İmler ile Anlamları](İmler-ile-Anlamları)
 * [Değişkenler](Değişkenler)
