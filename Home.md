@@ -1,4 +1,4 @@
-# YAZILIMCA - Türkçe Tabanlı Yazılım Dilleri Düzeni
+# YAZILIMCA - Türkçe Tabanlı Yazılım Dillerinin Düzeni
 Yazılım dillerinin ölçülerinin düzenlerinin belirlendiği kaynağa YAZILIMCA denir. Yazılım dili denince göz önüne az çok bir neŋ gelir. Bilinir ki Türkçe tabanlı yazılım dilleri tutarlılık ister. Geliştirilen yazılım dilleri YAZILIMCA'ya uygun geliştirildiğinde YAZILIMCA'nın kuralları işlemeye başlar.
 
 ## Çizgimiz
