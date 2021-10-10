@@ -17,3 +17,6 @@ Türkçe denildiğinde yalnız bir iki ülkeyi düşünüyorsanız büyük bir y
 İletişim çağının hiç olmadığı ölçüde geliştiği bu çağda Türkçeler de birbirine doğru yakınlaşmaya başladı. Türkçe'nin ortak söz varlığını bir araya getirmek için çalışan toplulukların varlığına değinseriz. Çok yakında bu söz varlığının dillendirilmesi ile karşı karşıya kalacağız... Yerleşim bölgeleri olarak bakarsak en doğumuzda Çin, Kore ve Japonya gibi türlü yönlerden büyüklüğü ile bildiğimiz ülkeler, en batımızda Amerika ve Avrupa ülkeleri, güneyimizde Arap Yarımadası ve Afrika ülkeleri, kuzeyimizde ise Rusya ve komşu ülkeleri yer alırken biz bunların arasında kalmış Türkçe konuşan kişileriz.
 
 Kısaca değindiğimiz bu bilgileri doğru yorumlarsanız Türkçe yazılım dili üzerinde çalışmaları için bir anlam çıkarabilirsiniz. En başta adını andığımız kişilerin ortak görüşlerine dayanarak matematiksel dil olan Türkçeyi bu alanda neden kullanmayalım?
+
+### Kazançlarımız
+- Kolaylık sağlaması
