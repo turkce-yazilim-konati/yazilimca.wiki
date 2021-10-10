@@ -7,6 +7,7 @@
 * [Amaçlar](Amaçlar)
 
 **İlkeler**
+* [Karşılık Seçme İlkeleri](Kar%C5%9F%C4%B1l%C4%B1k-Se%C3%A7me-%C4%B0lkeleri)
 
 **Bilgiler**
 * [İmler ile Anlamları](İmler-ile-Anlamları)
@@ -15,5 +16,5 @@
 
 # Alanlar
 * [Türkçeleştirme](T%C3%BCrk%C3%A7ele%C5%9Ftirme)
-* [İşte bunları](https://github.com/djangoogreniyorum/minik/wiki/bunu-yap)
-* [Olabilir mi?](https://github.com/djangoogreniyorum/minik/wiki/Olabilir-mi%3F)
+* [İşte bunları](bunu-yap)
+* [Olabilir mi?](Olabilir-mi%3F)
