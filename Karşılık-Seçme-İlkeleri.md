@@ -1,0 +1,1 @@
+Burada yakında herhangi bir kavrama, duruma karşılık sözcük seçme ilkeleri yazılacaktır.
