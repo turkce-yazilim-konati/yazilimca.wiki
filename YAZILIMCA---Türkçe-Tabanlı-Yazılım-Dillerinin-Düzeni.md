@@ -1,4 +1,3 @@
-# YAZILIMCA | Türkçe Tabanlı Yazılım Dillerinin Düzeni |
 Bilindiği üzere Türkçe eklemeli bir dil olarak tanımlanır. Türkçe tabanlı yazılım dillerinin yapısı da doğallıkla bambaşka olacaktır. İşte bunun için bir düzen gerekmektedir. Bu düzenin yazılı biçimde topluma açık olarak sunulması ilk başlardar gerçek kılınması gereken işlerlerdendir. Türkçe tabanlı yazılım dillerinin ölçülerini düzenlerini belirlendiğimiz kaynağa bu yüzden **YAZILIMCA** adını veriyoruz. Yazılımla ilgili tüm işlerin belirlendiği bir yapıyı ancak böyle bir adlandırma ile anlatabiliriz. 
 
 Yazılım dili denince alanla ilgilenen değme kişinin gözünde bir şeyler dirilir, görünür kılınır. Türkçe üzerine kuracağımız dillerimiz de bir tutarlılık üzerinde ilerlemelidir, örlemelidir. **Yazılımca**, bu alanda ölçü ve denge belirleyici bir sorumlulukla varlığını sürdürecektir.
