@@ -1,4 +1,4 @@
-# Türkçe Yazılım Dili
+# Yazılımca
 
 * [Anabet](https://github.com/turkce-yazilim-konati/yazilimca/wiki/)
 
