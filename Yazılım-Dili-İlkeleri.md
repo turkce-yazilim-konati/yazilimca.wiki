@@ -1,0 +1,1 @@
+Bu bete yazılım dilleri ile ilgili ilkelerimizi yazacağız.
