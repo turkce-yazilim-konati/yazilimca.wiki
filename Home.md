@@ -1,1 +1,1 @@
-Welcome to the yazilimca wiki!
+Yazılımca'nın bilegenine hoş geldiniz.
